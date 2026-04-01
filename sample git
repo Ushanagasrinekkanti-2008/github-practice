@@ -2,7 +2,5 @@
 int main()
 {
     printf("hello world");
-    printf("second line of sample git");
-    printf("add third line");
     return 0;
 }
